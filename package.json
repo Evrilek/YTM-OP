@@ -141,7 +141,7 @@
 		"util": "^0.12.5"
 	},
 	"devDependencies": {
-		"electron": "^27.0.2",
+		"electron": "^35.7.5",
 		"electron-builder": "^24.6.4"
 	},
 	"repository": {
